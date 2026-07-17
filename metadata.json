@@ -1,0 +1,6 @@
+{
+  "name": "Global English Academy",
+  "description": "An interactive, AI-powered English language learning and exam preparation platform for General English, IELTS, TOEFL, SAT, and Uzbek Multilevel exams, featuring a teacher dashboard and AI feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
